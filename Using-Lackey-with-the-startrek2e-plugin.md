@@ -1,8 +1,8 @@
-=Using Lackey with the startrek2e plugin=
+#Using Lackey with the startrek2e plugin
 
-==Building your deck==
+##Building your deck
 
-While you can access all cards in the Lackey Deckbuilder, constructing you deck may not be as comfortable as in the [http://www.trekcc.org/2e/decklists/index.php?mode=list TrekCC deckbuilder].
+While you can access all cards in the Lackey Deckbuilder, constructing you deck may not be as comfortable as in the [TrekCC deckbuilder](http://www.trekcc.org/2e/decklists/index.php?mode=list).
 Your deckbuilder screen in Lackey is split into 4 parts: your deck in the upper right *(1)*, a searchbox in the lower left *(2)*, search results in the lower right *(3)* and a preview of a selected card in the upper left of your screen.
 
 http://lackeyccg-startrek2e.googlecode.com/svn/images/2Edeckbuilder01.jpg
@@ -20,7 +20,7 @@ When finished you can give a deck an unique name (Lackey does NOT warn you if it
 There is a way to import a deck from the trekcc deckbuilder, alas at the moment slightly crooked - I'll post instructions soon...
 
 
-==Playing a game==
+##Playing a game
 
 First of all you have to connect to the Lackey server - go to the tab `Server` and connect. If your version is outdated Lackey will inform you immediately and ask you to update. After a successful connect you can see all players on the server *(5)* and also the plugin they use. The Game List will list all running and setup games *(6)*; as Lackey is mostly used by Magic and YuGiOh! players, it may be wise to arrange a game before you connect - you won't find many players there otherwise.
 
@@ -28,7 +28,7 @@ http://lackeyccg-startrek2e.googlecode.com/svn/images/2Egamestart01.jpg
 
 When both players have connected with the server one of them has to host a game *(7)*; the name of the game and the used plugin will appear in the Games list. The other player can then join the game and you're off for play.
 
-===Setting up the game===
+###Setting up the game
 
 Switching to the game you'll find a playmat *(8)* and two virtual seats for you and your opponent *(9)*. If you have not done so, you should load your deck (go to `Deck Editor`, select your deck and click on `Load to you`).
 
@@ -42,7 +42,7 @@ While seeding you can click on the missions tab to see all of your missions and 
 
 STCCG2e has a large spatial layout (not as big as 1e but still large compared to other games). So for most games it is wise to set the zoom to 75%-85%, simply to be able to overview all parts of the game. If you need to examine a card closely you can simply hoover your mouse over it.
 
-===Playing the game===
+###Playing the game
 
 The easiest way to draw your initial hand is to type `/draw7` (or simply `/d7`) in the chat area *(11)*.
 
@@ -68,7 +68,7 @@ Lackey offers no possibility to download a card; like in real games you have to 
 Lackey does not automatically add points. You'll have to enter points scored/lost yourself in the lefthand corner *(9)*.
 
 
-==Shortcuts in chat mode==
+##Shortcuts in chat mode
 
 All commands start with a /. These are the most commonly used commands:
  * `/clear` clear log.
@@ -78,7 +78,7 @@ All commands start with a /. These are the most commonly used commands:
  * `/save` save game
  * `/load` load saved game
 
-==Random tips==
+##Random tips
 
  * When you loose the connection simply reconnect; if only the non- hosting player looses the connection he can join the game again. It may be then necessary to either `Load saved game` or `Revert to Autosave` from the Main Menu.
 
@@ -89,3 +89,4 @@ All commands start with a /. These are the most commonly used commands:
  * If you use the same dilemma piles again and again you can copy them from a previous deck. Simply open the previous deck in the deckeditor and use the `Copy to clipboard` button. Open the deck you are working on, switch to the `Dilemmas:` and use the button `Paste`.
  
  * To evaluate your deck simply play a solitaire game. Load the deck to you and simulate the first few turns - you'll see if your deck works or not...  
+
