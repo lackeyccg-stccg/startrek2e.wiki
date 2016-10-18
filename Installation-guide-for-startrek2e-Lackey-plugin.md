@@ -1,6 +1,9 @@
-=Install guide=
+#summary Installation guide for startrek2e Lackey plugin
+#labels Featured,Phase-Deploy
 
-==Introduction==
+#Install guide
+
+##Introduction
 
 The plugin is available through the automatic update feature in Lackey, you only need to enter the URL to the updatescript, and it will automatically update the current plugin (if it is new enough, i.e. is named  startrek2e), or  download the plugin from scratch, if you don't have the pluin installed since before, or if it too old. You can skip to download all missing images if you like after you have re-started lackey after the initial update run, then lackey will fetch each card when you attempt to show them, but if you do want to download everything, you need to select "Download all missing card images" after lackey have been restarted (either you had an ok plugin before or not).
 
@@ -8,23 +11,23 @@ Since Lackey adds some extra time, especially when downloading the entire plugin
 
 http://lackeyccg-startrek2e.googlecode.com/svn/images/2Einstall.jpg
 
-==Here is the address you need:==
+##Here is the address you need:
 
 Update from URL: 
-http://lackeyccg-startrek2e.googlecode.com/svn/trunk/startrek2e/updatelist.txt
+<http://lackeyccg-startrek2e.googlecode.com/svn/trunk/startrek2e/updatelist.txt>
 
-==Quick Install Guide==
+##Quick Install Guide
 
-  # Open Lackey
-  # Go to tab "Preferences"
-  # Under "AutoUpdate", enter the address to "updatelist.txt" from above, where it says "Update from URL", and click the button to start update check and download.
-  # Restart Lackey.
-  # Go to "Preference" tab again, click on the button "Download all missing card images". (optional, if you want all pictures downloaded locally).
-  # Wait until Lackey says "You are done looking for all missing card images" (which might take a few hours if you need to download everything).
-  # Done!
+  * Open Lackey
+  * Go to tab "Preferences"
+  * Under "AutoUpdate", enter the address to "updatelist.txt" from above, where it says "Update from URL", and click the button to start update check and download.
+  * Restart Lackey.
+  * Go to "Preference" tab again, click on the button "Download all missing card images". (optional, if you want all pictures downloaded locally).
+  * Wait until Lackey says "You are done looking for all missing card images" (which might take a few hours if you need to download everything).
+  * Done!
 
-==Feedback==
+##Feedback
 If you have any questions, or if you cant get it to work, just ask me here, PM me, or send an email to: *nekrit.nava ( at ) gmail.com*.
-Also, improvement suggestions, missing cards, bugs, etc, just ask me, and I'll try to answer as soon as I can. For Lackey problems, visit http://www.lackeyccg.com/forum/
+Also, improvement suggestions, missing cards, bugs, etc, just ask me, and I'll try to answer as soon as I can. For Lackey problems, visit <http://www.lackeyccg.com/forum/>
 
-Install Guide is a shameless copy from our startrek1e guide by scox ... Thanks scox!
+This Install Guide is shamelessly copied from our startrek1e guide by scox ... Thanks scox!
