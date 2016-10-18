@@ -1,6 +1,3 @@
-#summary Installation guide for startrek2e Lackey plugin
-#labels Featured,Phase-Deploy
-
 #Install guide
 
 ##Introduction
