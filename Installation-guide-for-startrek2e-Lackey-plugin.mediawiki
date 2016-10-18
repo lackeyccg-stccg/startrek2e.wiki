@@ -3,7 +3,7 @@
 
 =Install guide=
 
-==Introduction=
+==Introduction==
 
 The plugin is available through the automatic update feature in Lackey, you only need to enter the URL to the updatescript, and it will automatically update the current plugin (if it is new enough, i.e. is named  startrek2e), or  download the plugin from scratch, if you don't have the pluin installed since before, or if it too old. You can skip to download all missing images if you like after you have re-started lackey after the initial update run, then lackey will fetch each card when you attempt to show them, but if you do want to download everything, you need to select "Download all missing card images" after lackey have been restarted (either you had an ok plugin before or not).
 
